@@ -5,7 +5,7 @@ Tags: woocommerce, abandoned cart, cart recovery, checkout, email marketing
 Requires at least: 6.9
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -72,6 +72,9 @@ The recovery email is a normal WooCommerce email under **WooCommerce > Settings 
 3. The recovery email as received by a customer, including their cart contents and discount code.
 
 == Changelog ==
+
+= 1.0.1 =
+* The Abandoned Carts and Cart Recovery admin screens now live under WooCommerce > HDWebmobile as tabs, alongside every other HDWebmobile plugin you have active, instead of their own separate WooCommerce submenu items. No functional changes to cart-recovery behavior.
 
 = 1.0.0 =
 * Initial release: dual Blocks/classic checkout email capture, Action Scheduler-driven recovery email, optional discount coupon, automatic recovery detection, admin cart dashboard, HPOS compatibility declared.
