@@ -21,7 +21,7 @@ class HDCART_Admin
 
     private function __construct()
     {
-        require_once HDCART_PLUGIN_DIR . 'includes/class-hdwebmobile-hub.php';
+        require_once HDCART_PLUGIN_DIR . 'includes/class-hdcart-hub.php';
         add_filter('hdwebmobile_hub_tabs', array($this, 'register_hub_tabs'));
         add_action('admin_init', array($this, 'page_init'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_admin_assets'));

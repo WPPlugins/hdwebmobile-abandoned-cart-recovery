@@ -3,9 +3,9 @@ Contributors: htrxuan
 Donate link: https://paypal.me/htrxuan/20
 Tags: woocommerce, abandoned cart, cart recovery, checkout, email marketing
 Requires at least: 6.9
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -35,6 +35,9 @@ Many existing cart-recovery plugins were built before the WooCommerce Checkout B
 * Email only — no SMS or push notifications in this version
 * No email marketing platform integration (Mailchimp, Klaviyo, etc.) in this version
 * If a visitor's browser blocks the session cookie WooCommerce itself needs for cart/checkout to function, no plugin — including this one — can track that visitor; this is a platform limitation, not something this plugin claims to work around
+
+= Enjoying this plugin? =
+If it helps your site, please consider [leaving an honest review on WordPress.org](https://wordpress.org/support/plugin/hdwebmobile-abandoned-cart-recovery/reviews/#new-post) -- it helps other WordPress users find it. Found a problem or have an idea? Please [open a support topic](https://wordpress.org/support/plugin/hdwebmobile-abandoned-cart-recovery/) first so it can be fixed.
 
 == Installation ==
 
@@ -72,6 +75,10 @@ The recovery email is a normal WooCommerce email under **WooCommerce > Settings 
 3. The recovery email as received by a customer, including their cart contents and discount code.
 
 == Changelog ==
+
+= 1.0.2 =
+* Confirmed compatibility with WordPress 7.1.
+* Renamed the internal hub-coordination class to a plugin-specific name for WordPress.org naming-convention compliance. No functional changes.
 
 = 1.0.1 =
 * The Abandoned Carts and Cart Recovery admin screens now live under WooCommerce > HDWebmobile as tabs, alongside every other HDWebmobile plugin you have active, instead of their own separate WooCommerce submenu items. No functional changes to cart-recovery behavior.
